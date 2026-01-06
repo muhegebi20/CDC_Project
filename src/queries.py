@@ -121,7 +121,7 @@ class CDCReporter:
         results = list(self.collection.aggregate(pipeline))
         
         if not results:
-            print("⚠️  Henüz değişiklik kaydı yok.\n")
+            print("Henüz değişiklik kaydı yok.\n")
             return []
         
         for i, result in enumerate(results, 1):

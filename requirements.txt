@@ -1,0 +1,7 @@
+dnspython==2.8.0
+greenlet==3.3.0
+psycopg2==2.9.11
+pymongo==4.15.5
+python-dotenv==1.2.1
+SQLAlchemy==2.0.45
+typing_extensions==4.15.0
